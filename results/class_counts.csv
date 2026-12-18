@@ -1,0 +1,15 @@
+﻿code,forest type,light squares,dark squares,training pixels used,test pixels used
+5,West Coast tropical evergreen,2054147,2082698,20000,1480889
+14,West Coast semi-evergreen,949340,986908,20000,786416
+16,Secondary evergreen Dipterocarp,213118,233913,20000,205918
+29,Lateritic semi-evergreen,8762,5465,6529,4947
+33,Very moist teak,66769,87424,20000,87424
+34,Moist teak,192832,223187,20000,215925
+36,Southern moist mixed deciduous,1383037,1365080,20000,1288679
+37,Secondary moist mixed deciduous,336273,335311,20000,312182
+83,Dry teak,97486,100430,20000,100430
+85,Southern dry mixed deciduous,112365,80438,20000,80433
+90,Dry deciduous scrub,12626,9963,11929,8978
+93,Dry grassland,79310,78787,20000,74249
+126,Nilgiri subtropical hill,329295,317798,20000,222559
+127,Sub-tropical hill savannah,51974,50429,20000,23656

@@ -1,0 +1,6 @@
+data/
+results/maps/*.tif
+__pycache__/
+*.npy
+*.npz
+*.h5

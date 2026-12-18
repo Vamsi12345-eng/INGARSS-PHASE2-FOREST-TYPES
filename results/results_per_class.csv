@@ -1,0 +1,85 @@
+﻿run,code,forest type,test pixels,producer's accuracy,user's accuracy,F1
+E1_L-DP_20260902,5,West Coast tropical evergreen,1480889,0.622,0.672,0.646
+E1_L-DP_20260902,14,West Coast semi-evergreen,786416,0.344,0.414,0.375
+E1_L-DP_20260902,16,Secondary evergreen Dipterocarp,205918,0.578,0.367,0.449
+E1_L-DP_20260902,29,Lateritic semi-evergreen,4947,0.353,0.282,0.313
+E1_L-DP_20260902,33,Very moist teak,87424,0.794,0.595,0.680
+E1_L-DP_20260902,34,Moist teak,215925,0.309,0.427,0.359
+E1_L-DP_20260902,36,Southern moist mixed deciduous,1288679,0.586,0.546,0.566
+E1_L-DP_20260902,37,Secondary moist mixed deciduous,312182,0.330,0.286,0.307
+E1_L-DP_20260902,83,Dry teak,100430,0.815,0.516,0.632
+E1_L-DP_20260902,85,Southern dry mixed deciduous,80433,0.598,0.678,0.635
+E1_L-DP_20260902,90,Dry deciduous scrub,8978,0.079,0.765,0.143
+E1_L-DP_20260902,93,Dry grassland,74249,0.329,0.384,0.355
+E1_L-DP_20260902,126,Nilgiri subtropical hill,222559,0.407,0.444,0.425
+E1_L-DP_20260902,127,Sub-tropical hill savannah,23656,0.221,0.203,0.212
+E1-E3_S-DP_20260902,5,West Coast tropical evergreen,1480889,0.642,0.678,0.660
+E1-E3_S-DP_20260902,14,West Coast semi-evergreen,786416,0.412,0.449,0.430
+E1-E3_S-DP_20260902,16,Secondary evergreen Dipterocarp,205918,0.469,0.415,0.440
+E1-E3_S-DP_20260902,29,Lateritic semi-evergreen,4947,0.000,0.000,0.000
+E1-E3_S-DP_20260902,33,Very moist teak,87424,0.821,0.594,0.689
+E1-E3_S-DP_20260902,34,Moist teak,215925,0.398,0.332,0.362
+E1-E3_S-DP_20260902,36,Southern moist mixed deciduous,1288679,0.446,0.586,0.507
+E1-E3_S-DP_20260902,37,Secondary moist mixed deciduous,312182,0.514,0.259,0.344
+E1-E3_S-DP_20260902,83,Dry teak,100430,0.690,0.516,0.591
+E1-E3_S-DP_20260902,85,Southern dry mixed deciduous,80433,0.573,0.327,0.417
+E1-E3_S-DP_20260902,90,Dry deciduous scrub,8978,0.149,0.736,0.248
+E1-E3_S-DP_20260902,93,Dry grassland,74249,0.400,0.338,0.366
+E1-E3_S-DP_20260902,126,Nilgiri subtropical hill,222559,0.288,0.350,0.316
+E1-E3_S-DP_20260902,127,Sub-tropical hill savannah,23656,0.044,0.173,0.071
+E1_L-DP+S-DP_20260902,5,West Coast tropical evergreen,1480889,0.727,0.708,0.717
+E1_L-DP+S-DP_20260902,14,West Coast semi-evergreen,786416,0.440,0.513,0.473
+E1_L-DP+S-DP_20260902,16,Secondary evergreen Dipterocarp,205918,0.583,0.532,0.556
+E1_L-DP+S-DP_20260902,29,Lateritic semi-evergreen,4947,0.032,0.621,0.061
+E1_L-DP+S-DP_20260902,33,Very moist teak,87424,0.804,0.684,0.739
+E1_L-DP+S-DP_20260902,34,Moist teak,215925,0.477,0.490,0.483
+E1_L-DP+S-DP_20260902,36,Southern moist mixed deciduous,1288679,0.670,0.634,0.651
+E1_L-DP+S-DP_20260902,37,Secondary moist mixed deciduous,312182,0.453,0.430,0.441
+E1_L-DP+S-DP_20260902,83,Dry teak,100430,0.791,0.766,0.779
+E1_L-DP+S-DP_20260902,85,Southern dry mixed deciduous,80433,0.818,0.640,0.718
+E1_L-DP+S-DP_20260902,90,Dry deciduous scrub,8978,0.243,0.950,0.387
+E1_L-DP+S-DP_20260902,93,Dry grassland,74249,0.480,0.511,0.495
+E1_L-DP+S-DP_20260902,126,Nilgiri subtropical hill,222559,0.467,0.587,0.520
+E1_L-DP+S-DP_20260902,127,Sub-tropical hill savannah,23656,0.198,0.417,0.268
+E2_L-DP-from-FP_20260918,5,West Coast tropical evergreen,1480889,0.658,0.731,0.693
+E2_L-DP-from-FP_20260918,14,West Coast semi-evergreen,786416,0.326,0.431,0.371
+E2_L-DP-from-FP_20260918,16,Secondary evergreen Dipterocarp,205918,0.492,0.319,0.387
+E2_L-DP-from-FP_20260918,29,Lateritic semi-evergreen,4947,0.357,0.333,0.345
+E2_L-DP-from-FP_20260918,33,Very moist teak,87424,0.670,0.647,0.658
+E2_L-DP-from-FP_20260918,34,Moist teak,215925,0.404,0.537,0.461
+E2_L-DP-from-FP_20260918,36,Southern moist mixed deciduous,1288679,0.654,0.528,0.584
+E2_L-DP-from-FP_20260918,37,Secondary moist mixed deciduous,312182,0.316,0.339,0.327
+E2_L-DP-from-FP_20260918,83,Dry teak,100430,0.741,0.604,0.666
+E2_L-DP-from-FP_20260918,85,Southern dry mixed deciduous,80433,0.575,0.446,0.502
+E2_L-DP-from-FP_20260918,90,Dry deciduous scrub,8978,0.073,0.814,0.134
+E2_L-DP-from-FP_20260918,93,Dry grassland,74249,0.495,0.489,0.492
+E2_L-DP-from-FP_20260918,126,Nilgiri subtropical hill,222559,0.390,0.468,0.426
+E2_L-DP-from-FP_20260918,127,Sub-tropical hill savannah,23656,0.236,0.397,0.296
+E2_L-FP_20260918,5,West Coast tropical evergreen,1480889,0.690,0.749,0.718
+E2_L-FP_20260918,14,West Coast semi-evergreen,786416,0.452,0.503,0.477
+E2_L-FP_20260918,16,Secondary evergreen Dipterocarp,205918,0.536,0.471,0.501
+E2_L-FP_20260918,29,Lateritic semi-evergreen,4947,0.083,0.228,0.122
+E2_L-FP_20260918,33,Very moist teak,87424,0.689,0.580,0.630
+E2_L-FP_20260918,34,Moist teak,215925,0.544,0.587,0.565
+E2_L-FP_20260918,36,Southern moist mixed deciduous,1288679,0.723,0.601,0.657
+E2_L-FP_20260918,37,Secondary moist mixed deciduous,312182,0.305,0.449,0.363
+E2_L-FP_20260918,83,Dry teak,100430,0.781,0.802,0.791
+E2_L-FP_20260918,85,Southern dry mixed deciduous,80433,0.814,0.658,0.728
+E2_L-FP_20260918,90,Dry deciduous scrub,8978,0.326,0.838,0.470
+E2_L-FP_20260918,93,Dry grassland,74249,0.534,0.586,0.559
+E2_L-FP_20260918,126,Nilgiri subtropical hill,222559,0.597,0.565,0.581
+E2_L-FP_20260918,127,Sub-tropical hill savannah,23656,0.335,0.468,0.391
+E3_S-CP_20260918,5,West Coast tropical evergreen,1480889,0.681,0.708,0.694
+E3_S-CP_20260918,14,West Coast semi-evergreen,786416,0.457,0.508,0.481
+E3_S-CP_20260918,16,Secondary evergreen Dipterocarp,205918,0.566,0.555,0.561
+E3_S-CP_20260918,29,Lateritic semi-evergreen,4947,0.021,0.176,0.038
+E3_S-CP_20260918,33,Very moist teak,87424,0.801,0.643,0.714
+E3_S-CP_20260918,34,Moist teak,215925,0.451,0.481,0.465
+E3_S-CP_20260918,36,Southern moist mixed deciduous,1288679,0.636,0.581,0.607
+E3_S-CP_20260918,37,Secondary moist mixed deciduous,312182,0.344,0.418,0.378
+E3_S-CP_20260918,83,Dry teak,100430,0.833,0.638,0.722
+E3_S-CP_20260918,85,Southern dry mixed deciduous,80433,0.909,0.540,0.677
+E3_S-CP_20260918,90,Dry deciduous scrub,8978,0.453,0.749,0.565
+E3_S-CP_20260918,93,Dry grassland,74249,0.511,0.396,0.446
+E3_S-CP_20260918,126,Nilgiri subtropical hill,222559,0.366,0.460,0.408
+E3_S-CP_20260918,127,Sub-tropical hill savannah,23656,0.378,0.331,0.353

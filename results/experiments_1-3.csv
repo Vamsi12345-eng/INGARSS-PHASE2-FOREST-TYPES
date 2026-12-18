@@ -1,0 +1,6 @@
+﻿experiment,comparison,gain in macro F1,95% from,95% to
+1,L+S vs L only,0.085,0.044,0.152
+1,L+S vs S only,0.132,0.098,0.192
+2,L-band: FP vs DP,0.086,0.036,0.132
+3,S-band: CP vs DP,0.119,0.063,0.167
+check,"Same L-band channels, 18 Sep vs 2 Sep",0.018,-0.025,0.049

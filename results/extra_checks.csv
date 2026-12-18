@@ -1,0 +1,8 @@
+﻿macro F1,main result,chessboard colours swapped,windows up to 360 m only,pixel position added
+"L-DP, 2 Sep",0.435,0.424,0.228,0.658
+"S-DP, 2 Sep",0.389,0.363,0.168,0.635
+"L-DP + S-DP, 2 Sep",0.521,0.524,0.345,0.653
+"L-DP (from FP), 18 Sep",0.453,0.418,0.245,0.665
+"L-FP, 18 Sep",0.539,0.515,0.307,0.666
+"S-CP, 18 Sep",0.508,0.488,0.230,0.637
+"Position only, no radar",,,,0.617
